@@ -1,0 +1,2051 @@
+{
+  "updatedAt": "2026-11-28T11:20:00Z",
+  "count": 65,
+  "wines": [
+    {
+      "id": "sa-1",
+      "name": "Diemersdal Estate Sauvignon Blanc",
+      "producer": "Diemersdal",
+      "cultivar": "Sauvignon Blanc",
+      "type": "White",
+      "region": "Durbanville",
+      "volumeMl": 750,
+      "abv": 13.5,
+      "vivino": 4.1,
+      "vivinoCount": 4820,
+      "platters": 4.0,
+      "notes": "Crisp passionfruit, lime zest, gooseberry and wet-stone minerality.",
+      "pairing": "Grilled snoek, West Coast mussels, goat's cheese salad",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 109.99,
+          "singlePromoPrice": 89.99,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R20",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=Diemersdal%20Sauvignon%20Blanc"
+        },
+        {
+          "store": "Woolworths",
+          "line": "Woolworths WCellar",
+          "regPrice": 109.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 82.49,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=Diemersdal%20Sauvignon%20Blanc&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-2",
+      "name": "Beyerskloof Pinotage",
+      "producer": "Beyerskloof",
+      "cultivar": "Pinotage",
+      "type": "Red",
+      "region": "Stellenbosch",
+      "volumeMl": 750,
+      "abv": 14.0,
+      "vivino": 3.8,
+      "vivinoCount": 6350,
+      "platters": 3.5,
+      "notes": "Dark plum, black cherry, cedar spice and smooth smoky tannins.",
+      "pairing": "Boerewors off the braai, lambtjops, bobotie",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 134.0,
+          "singlePromoPrice": 99.0,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R35",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=Beyerskloof%20Pinotage"
+        },
+        {
+          "store": "Woolworths",
+          "line": "Woolworths WCellar",
+          "regPrice": 119.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 89.99,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=Beyerskloof%20Pinotage&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-3",
+      "name": "Fat Bastard The Golden Reserve",
+      "producer": "Fat Bastard",
+      "cultivar": "Cabernet / Shiraz",
+      "type": "Red",
+      "region": "Robertson",
+      "volumeMl": 750,
+      "abv": 14.0,
+      "vivino": 4.0,
+      "vivinoCount": 2410,
+      "platters": 3.5,
+      "notes": "Plush ripe blackberry, dark mocha oak and velvety palate weight.",
+      "pairing": "Ribeye steak, smoky beef ribs, mature cheddar",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 164.0,
+          "singlePromoPrice": 129.0,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R35",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=Fat%20Bastard%20Golden%20Reserve"
+        }
+      ]
+    },
+    {
+      "id": "sa-4",
+      "name": "Nederburg Baronne Cabernet Shiraz",
+      "producer": "Nederburg",
+      "cultivar": "Cabernet / Shiraz",
+      "type": "Red",
+      "region": "Paarl",
+      "volumeMl": 750,
+      "abv": 13.8,
+      "vivino": 3.8,
+      "vivinoCount": 4910,
+      "platters": 3.5,
+      "notes": "Juicy redcurrant, black pepper, clove spice and supple tannins.",
+      "pairing": "rump sosaties, pizza, Sunday roast beef",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 99.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 75.0,
+          "promoText": "2 for R150 (Save R50)",
+          "promoRequiresMulti": true,
+          "url": "https://www.checkers.co.za/search?q=Nederburg%20Baronne"
+        }
+      ]
+    },
+    {
+      "id": "sa-5",
+      "name": "Durbanville Hills Sauvignon Blanc",
+      "producer": "Durbanville Hills",
+      "cultivar": "Sauvignon Blanc",
+      "type": "White",
+      "region": "Durbanville",
+      "volumeMl": 750,
+      "abv": 13.0,
+      "vivino": 3.8,
+      "vivinoCount": 3890,
+      "platters": 3.5,
+      "notes": "Guava, green fig, winter melon and zesty Atlantic breeze acidity.",
+      "pairing": "Calamari strips, sushi, chicken Caesar salad",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 99.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 66.67,
+          "promoText": "3 for R200 (Save R100)",
+          "promoRequiresMulti": true,
+          "url": "https://www.checkers.co.za/search?q=Durbanville%20Hills%20Sauvignon%20Blanc"
+        }
+      ]
+    },
+    {
+      "id": "sa-6",
+      "name": "Krone Night Nectar Demi-Sec Cap Classique",
+      "producer": "Krone (Twee Jonge Gezellen)",
+      "cultivar": "Cap Classique",
+      "type": "Sparkling",
+      "region": "Tulbagh",
+      "volumeMl": 750,
+      "abv": 12.0,
+      "vivino": 4.2,
+      "vivinoCount": 2180,
+      "platters": 4.0,
+      "notes": "Baked yellow apple, honeycomb, toasted brioche and creamy fine mousse.",
+      "pairing": "Spiced Thai curry, celebratory brunch, almond tart",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 229.99,
+          "singlePromoPrice": 179.99,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R50",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=Krone%20Night%20Nectar"
+        },
+        {
+          "store": "Woolworths",
+          "line": "Woolworths WCellar",
+          "regPrice": 229.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 172.49,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=Krone%20Night%20Nectar&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-7",
+      "name": "Graham Beck Brut Cap Classique",
+      "producer": "Graham Beck",
+      "cultivar": "Cap Classique",
+      "type": "Sparkling",
+      "region": "Robertson",
+      "volumeMl": 750,
+      "abv": 12.0,
+      "vivino": 4.1,
+      "vivinoCount": 7450,
+      "platters": 4.0,
+      "notes": "Fresh lime blossom, brioche crust, silver-green citrus and pinpoint bubbles.",
+      "pairing": "Fresh oysters, smoked salmon blinis, celebratory toasts",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 234.99,
+          "singlePromoPrice": 199.99,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R35",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=Graham%20Beck%20Brut"
+        },
+        {
+          "store": "Woolworths",
+          "line": "Woolworths WCellar",
+          "regPrice": 239.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 179.99,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=Graham%20Beck%20Brut&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-8",
+      "name": "Rupert & Rothschild Classique",
+      "producer": "Rupert & Rothschild",
+      "cultivar": "Bordeaux Blend",
+      "type": "Red",
+      "region": "Franschhoek",
+      "volumeMl": 750,
+      "abv": 14.0,
+      "vivino": 4.2,
+      "vivinoCount": 9120,
+      "platters": 4.0,
+      "notes": "Cassis,raspberry leaf, pencil shavings, dark chocolate and seamless French oak.",
+      "pairing": "Karoo rack of lamb, fillet steak, aged Gouda",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 264.99,
+          "singlePromoPrice": 219.99,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R45",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=Rupert%20Rothschild%20Classique"
+        },
+        {
+          "store": "Woolworths",
+          "line": "Woolworths WCellar",
+          "regPrice": 269.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 202.49,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=Rupert%20Rothschild%20Classique&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-9",
+      "name": "Kanonkop Kadette Cape Blend",
+      "producer": "Kanonkop",
+      "cultivar": "Cape Blend",
+      "type": "Red",
+      "region": "Stellenbosch",
+      "volumeMl": 750,
+      "abv": 14.0,
+      "vivino": 4.0,
+      "vivinoCount": 8300,
+      "platters": 4.0,
+      "notes": "Pinotage-led blend showing mulberry, espresso spice and chalky Simonsberg grip.",
+      "pairing": "Venison potjie, T-bone on the coals, biltong platter",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 154.99,
+          "singlePromoPrice": 134.99,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R20",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=Kanonkop%20Kadette"
+        },
+        {
+          "store": "Woolworths",
+          "line": "Woolworths WCellar",
+          "regPrice": 159.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 119.99,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=Kanonkop%20Kadette&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-10",
+      "name": "Spier Signature Chenin Blanc",
+      "producer": "Spier",
+      "cultivar": "Chenin Blanc",
+      "type": "White",
+      "region": "Stellenbosch",
+      "volumeMl": 750,
+      "abv": 13.5,
+      "vivino": 3.8,
+      "vivinoCount": 5210,
+      "platters": 3.5,
+      "notes": "White peach, crisp green apple, guava blossom and refreshing finish.",
+      "pairing": "Cape Malay chicken curry, roast pork belly, summer salads",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 94.99,
+          "singlePromoPrice": 79.99,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R15",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=Spier%20Chenin%20Blanc"
+        },
+        {
+          "store": "Woolworths",
+          "line": "Woolworths WCellar",
+          "regPrice": 94.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 71.24,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=Spier%20Chenin%20Blanc&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-11",
+      "name": "Buitenverwachting Buiten Blanc",
+      "producer": "Buitenverwachting",
+      "cultivar": "White Blend",
+      "type": "White",
+      "region": "Constantia",
+      "volumeMl": 750,
+      "abv": 13.0,
+      "vivino": 4.0,
+      "vivinoCount": 4420,
+      "platters": 3.5,
+      "notes": "Iconic Constantia Sauvignon-led blend with ripe gooseberry, green melon and lime.",
+      "pairing": "Grilled kingklip, prawn pasta, asparagus tart",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 99.99,
+          "singlePromoPrice": 84.99,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R15",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=Buiten%20Blanc"
+        },
+        {
+          "store": "Woolworths",
+          "line": "Woolworths WCellar",
+          "regPrice": 104.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 78.74,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=Buiten%20Blanc&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-12",
+      "name": "De Wetshof Limestone Hill Chardonnay",
+      "producer": "De Wetshof",
+      "cultivar": "Chardonnay",
+      "type": "White",
+      "region": "Robertson",
+      "volumeMl": 750,
+      "abv": 13.5,
+      "vivino": 4.1,
+      "vivinoCount": 5190,
+      "platters": 4.0,
+      "notes": "Unoaked limestone purity: grapefruit, white peach, hazelnut and creamy lees texture.",
+      "pairing": "Butter-basted crayfish, roast chicken, creamy mushroom risotto",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 119.99,
+          "singlePromoPrice": 109.99,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R10",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=Limestone%20Hill%20Chardonnay"
+        },
+        {
+          "store": "Woolworths",
+          "line": "Woolworths WCellar",
+          "regPrice": 129.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 97.49,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=Limestone%20Hill&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-13",
+      "name": "The Wolftrap Red (Syrah Mourvedre Viognier)",
+      "producer": "Boekenhoutskloof",
+      "cultivar": "Rhone Blend",
+      "type": "Red",
+      "region": "Franschhoek",
+      "volumeMl": 750,
+      "abv": 14.0,
+      "vivino": 3.8,
+      "vivinoCount": 6120,
+      "platters": 3.5,
+      "notes": "Spiced black plum, violet perfume, cracked black pepper and supple warmth.",
+      "pairing": "Skilpadjies, braaibroodjies, lamb sosaties",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 79.99,
+          "singlePromoPrice": 64.99,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R15",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=Wolftrap%20Red"
+        },
+        {
+          "store": "Woolworths",
+          "line": "Woolworths WCellar",
+          "regPrice": 84.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 63.74,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=Wolftrap&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-14",
+      "name": "Kleine Zalze Cellar Selection Chenin Blanc",
+      "producer": "Kleine Zalze",
+      "cultivar": "Chenin Blanc",
+      "type": "White",
+      "region": "Stellenbosch",
+      "volumeMl": 750,
+      "abv": 13.5,
+      "vivino": 3.9,
+      "vivinoCount": 4780,
+      "platters": 3.5,
+      "notes": "Tropical yellow melon, ripe pear, flinty lees depth and vibrant citrus zip.",
+      "pairing": "Peri-peri prawns, roast spatchcock chicken, Camembert",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 99.99,
+          "singlePromoPrice": 84.99,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R15",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=Kleine%20Zalze%20Chenin%20Blanc"
+        },
+        {
+          "store": "Woolworths",
+          "line": "Woolworths WCellar",
+          "regPrice": 99.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 89.99,
+          "promoText": "Buy Any 2 Save 10% Kleine Zalze",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=Kleine%20Zalze%20Chenin%20Blanc&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-15",
+      "name": "Kleine Zalze Vineyard Selection Chenin Blanc",
+      "producer": "Kleine Zalze",
+      "cultivar": "Chenin Blanc",
+      "type": "White",
+      "region": "Stellenbosch",
+      "volumeMl": 750,
+      "abv": 13.5,
+      "vivino": 4.2,
+      "vivinoCount": 2690,
+      "platters": 4.5,
+      "notes": "Old-vine bushvine concentration: apricot kernel, honeycomb, subtle French oak.",
+      "pairing": "Pork belly crackling, Cape Malay bobotie, aged Gruyere",
+      "stores": [
+        {
+          "store": "Woolworths",
+          "line": "Woolworths WCellar",
+          "regPrice": 179.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 134.99,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=Kleine%20Zalze%20Vineyard%20Selection&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-16",
+      "name": "Odd Bins Bin 927 Reserve Cabernet Sauvignon",
+      "producer": "Checkers Odd Bins",
+      "cultivar": "Cabernet Sauvignon",
+      "type": "Red",
+      "region": "Stellenbosch",
+      "volumeMl": 750,
+      "abv": 14.0,
+      "vivino": 4.1,
+      "vivinoCount": 620,
+      "platters": 4.0,
+      "notes": "Limited parcel Stellenbosch Cab with blackcurrant leaf, graphite and firm oak.",
+      "pairing": "Picanha rump on the coals, beef short-rib",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers Odd Bins",
+          "regPrice": 129.99,
+          "singlePromoPrice": 99.99,
+          "multiBuyPrice": 89.99,
+          "promoText": "Xtra Savings R99.99 | Buy 2 Save 20%",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=Odd%20Bins%20Cabernet"
+        }
+      ]
+    },
+    {
+      "id": "sa-17",
+      "name": "Odd Bins Bin 415 Barrel Fermented Chenin Blanc",
+      "producer": "Checkers Odd Bins",
+      "cultivar": "Chenin Blanc",
+      "type": "White",
+      "region": "Swartland",
+      "volumeMl": 750,
+      "abv": 13.5,
+      "vivino": 4.0,
+      "vivinoCount": 440,
+      "platters": 3.5,
+      "notes": "Baked quince, toasted almond, citrus oil and textured Swartland salinity.",
+      "pairing": "Roast herb chicken, creamy seafood potjie",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers Odd Bins",
+          "regPrice": 94.99,
+          "singlePromoPrice": 79.99,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R15",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=Odd%20Bins%20Chenin%20Blanc"
+        }
+      ]
+    },
+    {
+      "id": "sa-18",
+      "name": "Odd Bins Bin 618 Cool Climate Sauvignon Blanc",
+      "producer": "Checkers Odd Bins",
+      "cultivar": "Sauvignon Blanc",
+      "type": "White",
+      "region": "Elgin",
+      "volumeMl": 750,
+      "abv": 13.0,
+      "vivino": 4.0,
+      "vivinoCount": 510,
+      "platters": 3.5,
+      "notes": "Crisp white asparagus, granadilla, lime pith and racy Elgin minerality.",
+      "pairing": "Linefish on the braai, Thai green prawn salad",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers Odd Bins",
+          "regPrice": 99.99,
+          "singlePromoPrice": 84.99,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R15",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=Odd%20Bins%20Sauvignon%20Blanc"
+        }
+      ]
+    },
+    {
+      "id": "sa-19",
+      "name": "Woolworths Signature Chenin Blanc (Ken Forrester)",
+      "producer": "Woolworths x Ken Forrester",
+      "cultivar": "Chenin Blanc",
+      "type": "White",
+      "region": "Stellenbosch",
+      "volumeMl": 750,
+      "abv": 13.5,
+      "vivino": 4.2,
+      "vivinoCount": 890,
+      "platters": 4.0,
+      "notes": "Rich melon, honeycomb, baked apple and poised French oak spice.",
+      "pairing": "Duck breast, roast turkey, spiced butternut risotto",
+      "stores": [
+        {
+          "store": "Woolworths",
+          "line": "Woolworths Signature",
+          "regPrice": 169.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 127.49,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=Woolworths%20Signature%20Chenin%20Blanc&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-20",
+      "name": "Woolworths Signature Chardonnay (Paul Cluver)",
+      "producer": "Woolworths x Paul Cluver",
+      "cultivar": "Chardonnay",
+      "type": "White",
+      "region": "Elgin",
+      "volumeMl": 750,
+      "abv": 13.0,
+      "vivino": 4.2,
+      "vivinoCount": 740,
+      "platters": 4.5,
+      "notes": "Taut Elgin citrus blossom, toasted brioche, oatmeal and crystalline acidity.",
+      "pairing": "Pan-seared salmon, roast guinea fowl, brie",
+      "stores": [
+        {
+          "store": "Woolworths",
+          "line": "Woolworths Signature",
+          "regPrice": 179.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 134.99,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=Signature%20Chardonnay&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-21",
+      "name": "Woolworths Signature Cabernet Sauvignon (Hartenberg)",
+      "producer": "Woolworths x Hartenberg",
+      "cultivar": "Cabernet Sauvignon",
+      "type": "Red",
+      "region": "Stellenbosch",
+      "volumeMl": 750,
+      "abv": 14.0,
+      "vivino": 4.2,
+      "vivinoCount": 680,
+      "platters": 4.0,
+      "notes": "Deep cassis, cigar box, crushed herbs and polished Bottelary tannins.",
+      "pairing": "Dry-aged sirloin, Karoo lamb shank, mature cheddar",
+      "stores": [
+        {
+          "store": "Woolworths",
+          "line": "Woolworths Signature",
+          "regPrice": 209.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 157.49,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=Signature%20Cabernet%20Sauvignon&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-22",
+      "name": "Woolworths Cap Classique Brut (Villiera)",
+      "producer": "Woolworths x Villiera",
+      "cultivar": "Cap Classique",
+      "type": "Sparkling",
+      "region": "Stellenbosch",
+      "volumeMl": 750,
+      "abv": 12.0,
+      "vivino": 4.0,
+      "vivinoCount": 950,
+      "platters": 4.0,
+      "notes": "Biscuity lees complexity, crisp green apple and lively persistent mousse.",
+      "pairing": "Tempura prawns, oysters, celebratory canapes",
+      "stores": [
+        {
+          "store": "Woolworths",
+          "line": "Woolworths Signature",
+          "regPrice": 189.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 142.49,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=Woolworths%20Cap%20Classique%20Brut&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-23",
+      "name": "Pongracz Brut Cap Classique",
+      "producer": "Pongracz",
+      "cultivar": "Cap Classique",
+      "type": "Sparkling",
+      "region": "Stellenbosch",
+      "volumeMl": 750,
+      "abv": 12.0,
+      "vivino": 4.0,
+      "vivinoCount": 4120,
+      "platters": 4.0,
+      "notes": "Classic Pinot Noir & Chardonnay blend with black fruit richness and baked bread.",
+      "pairing": "Smoked trout, sushi platter, roast poultry",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 229.0,
+          "singlePromoPrice": 174.0,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R55",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=Pongracz%20Brut"
+        }
+      ]
+    },
+    {
+      "id": "sa-24",
+      "name": "La Gioiosa Brut Prosecco DOC",
+      "producer": "La Gioiosa",
+      "cultivar": "Prosecco",
+      "type": "Sparkling",
+      "region": "Treviso, Italy",
+      "volumeMl": 750,
+      "abv": 11.0,
+      "vivino": 3.8,
+      "vivinoCount": 14200,
+      "platters": null,
+      "notes": "White blossom, Williams pear, crisp golden apple and light refreshing fizz.",
+      "pairing": "Aperitivo platters, prosciutto & melon, calamari",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 169.99,
+          "singlePromoPrice": 139.99,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R30",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=La%20Gioiosa%20Prosecco"
+        }
+      ]
+    },
+    {
+      "id": "sa-25",
+      "name": "Simonsig Kaapse Vonkel Brut",
+      "producer": "Simonsig",
+      "cultivar": "Cap Classique",
+      "type": "Sparkling",
+      "region": "Stellenbosch",
+      "volumeMl": 750,
+      "abv": 12.0,
+      "vivino": 4.0,
+      "vivinoCount": 3680,
+      "platters": 4.0,
+      "notes": "South Africa's pioneering MCC: white peach, lemon brioche and red berry lift.",
+      "pairing": "West Coast oysters, snoek pate, celebration feasts",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 219.99,
+          "singlePromoPrice": 189.99,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R30",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=Simonsig%20Kaapse%20Vonkel"
+        },
+        {
+          "store": "Woolworths",
+          "line": "Woolworths WCellar",
+          "regPrice": 224.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 168.74,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=Simonsig%20Cap%20Classique&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-26",
+      "name": "Boschendal Nicolas Red Blend",
+      "producer": "Boschendal",
+      "cultivar": "Bordeaux / Syrah Blend",
+      "type": "Red",
+      "region": "Franschhoek",
+      "volumeMl": 750,
+      "abv": 14.0,
+      "vivino": 4.2,
+      "vivinoCount": 3490,
+      "platters": 4.5,
+      "notes": "Layered mulberry, plum, spice-box and silky Shiraz-lifted Bordeaux structure.",
+      "pairing": "Braised oxtail, lamb noisettes, aged Boerenkaas",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 229.99,
+          "singlePromoPrice": 199.99,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R30",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=Boschendal%20Nicolas"
+        }
+      ]
+    },
+    {
+      "id": "sa-27",
+      "name": "Boschendal 1685 Chenin Blanc",
+      "producer": "Boschendal",
+      "cultivar": "Chenin Blanc",
+      "type": "White",
+      "region": "Coastal Region",
+      "volumeMl": 750,
+      "abv": 13.5,
+      "vivino": 4.0,
+      "vivinoCount": 3910,
+      "platters": 4.0,
+      "notes": "Sun-ripened pear, tangerine, cinnamon-kissed lees and creamy mid-palate.",
+      "pairing": "Mild korma curry, honey-glazed gammon, roast chicken",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 129.99,
+          "singlePromoPrice": 109.99,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R20",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=Boschendal%201685%20Chenin"
+        },
+        {
+          "store": "Woolworths",
+          "line": "Woolworths WCellar",
+          "regPrice": 134.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 101.24,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=Boschendal%201685&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-28",
+      "name": "Tokara Sauvignon Blanc",
+      "producer": "Tokara",
+      "cultivar": "Sauvignon Blanc",
+      "type": "White",
+      "region": "Stellenbosch / Elgin",
+      "volumeMl": 750,
+      "abv": 13.0,
+      "vivino": 4.0,
+      "vivinoCount": 3180,
+      "platters": 4.0,
+      "notes": "Cape gooseberry, lemongrass, passionfruit and crisp Helshoogte tension.",
+      "pairing": "Fresh yellowtail on the coals, ceviche, feta salad",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 139.99,
+          "singlePromoPrice": 119.99,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R20",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=Tokara%20Sauvignon%20Blanc"
+        },
+        {
+          "store": "Woolworths",
+          "line": "Woolworths WCellar",
+          "regPrice": 144.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 108.74,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=Tokara%20Sauvignon%20Blanc&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-29",
+      "name": "Tokara Cabernet Sauvignon",
+      "producer": "Tokara",
+      "cultivar": "Cabernet Sauvignon",
+      "type": "Red",
+      "region": "Stellenbosch",
+      "volumeMl": 750,
+      "abv": 14.0,
+      "vivino": 4.1,
+      "vivinoCount": 4210,
+      "platters": 4.0,
+      "notes": "Dark cherry, cassis, dried origanum, cocoa nib and classic Simonsberg poise.",
+      "pairing": "Flame-grilled ribeye, beef Wellington, venison",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 169.99,
+          "singlePromoPrice": 144.99,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R25",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=Tokara%20Cabernet%20Sauvignon"
+        },
+        {
+          "store": "Woolworths",
+          "line": "Woolworths WCellar",
+          "regPrice": 174.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 131.24,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=Tokara%20Cabernet&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-30",
+      "name": "Paul Cluver Village Sauvignon Blanc",
+      "producer": "Paul Cluver",
+      "cultivar": "Sauvignon Blanc",
+      "type": "White",
+      "region": "Elgin",
+      "volumeMl": 750,
+      "abv": 13.0,
+      "vivino": 4.1,
+      "vivinoCount": 2120,
+      "platters": 4.0,
+      "notes": "Cool-climate blackcurrant bud, elderflower, granadilla and flinty finish.",
+      "pairing": "Steamed mussels, herb-crusted hake, goat cheese",
+      "stores": [
+        {
+          "store": "Woolworths",
+          "line": "Woolworths WCellar",
+          "regPrice": 134.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 101.24,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=Paul%20Cluver%20Sauvignon%20Blanc&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-31",
+      "name": "Cederberg Sauvignon Blanc",
+      "producer": "Cederberg",
+      "cultivar": "Sauvignon Blanc",
+      "type": "White",
+      "region": "Cederberg",
+      "volumeMl": 750,
+      "abv": 13.0,
+      "vivino": 4.2,
+      "vivinoCount": 3890,
+      "platters": 4.5,
+      "notes": "High-altitude purity: green fig, white asparagus, gooseberry and electric zing.",
+      "pairing": "Fresh sushi, grilled prawns, summer green salads",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 169.99,
+          "singlePromoPrice": 149.99,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R20",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=Cederberg%20Sauvignon%20Blanc"
+        },
+        {
+          "store": "Woolworths",
+          "line": "Woolworths WCellar",
+          "regPrice": 169.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 127.49,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=Cederberg%20Sauvignon%20Blanc&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-32",
+      "name": "Meerlust Rubicon",
+      "producer": "Meerlust",
+      "cultivar": "Bordeaux Blend",
+      "type": "Red",
+      "region": "Stellenbosch",
+      "volumeMl": 750,
+      "abv": 14.0,
+      "vivino": 4.3,
+      "vivinoCount": 14600,
+      "platters": 4.5,
+      "notes": "Benchmark Cape First Growth: violets, cassis, cedarwood, cigar box and regal structure.",
+      "pairing": "Prime rib on the bone, venison loin, cellar-worthy occasions",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 579.99,
+          "singlePromoPrice": 499.99,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R80",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=Meerlust%20Rubicon"
+        },
+        {
+          "store": "Woolworths",
+          "line": "Woolworths WCellar",
+          "regPrice": 589.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 442.49,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=Meerlust%20Rubicon&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-33",
+      "name": "Meerlust Red",
+      "producer": "Meerlust",
+      "cultivar": "Bordeaux Blend",
+      "type": "Red",
+      "region": "Stellenbosch",
+      "volumeMl": 750,
+      "abv": 13.5,
+      "vivino": 4.0,
+      "vivinoCount": 3980,
+      "platters": 4.0,
+      "notes": "Accessible estate Bordeaux blend with juicy dark plum, tobacco leaf and fine tannins.",
+      "pairing": "Lamb chops, roast beef fillet, mushroom pasta",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 189.99,
+          "singlePromoPrice": 164.99,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R25",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=Meerlust%20Red"
+        },
+        {
+          "store": "Woolworths",
+          "line": "Woolworths WCellar",
+          "regPrice": 194.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 146.24,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=Meerlust%20Red&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-34",
+      "name": "Vilafonte Seriously Old Dirt",
+      "producer": "Vilafonte",
+      "cultivar": "Bordeaux Blend",
+      "type": "Red",
+      "region": "Paarl",
+      "volumeMl": 750,
+      "abv": 14.0,
+      "vivino": 4.3,
+      "vivinoCount": 4750,
+      "platters": 4.5,
+      "notes": "Silky black cherry, spiced mocha, dried fig and plush, seamless Paarl tannins.",
+      "pairing": "Chateaubriand, slow-braised lamb shoulder, truffle dishes",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 349.99,
+          "singlePromoPrice": 299.99,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R50",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=Seriously%20Old%20Dirt"
+        },
+        {
+          "store": "Woolworths",
+          "line": "Woolworths WCellar",
+          "regPrice": 359.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 269.99,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=Seriously%20Old%20Dirt&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-35",
+      "name": "Spier Creative Block 5",
+      "producer": "Spier",
+      "cultivar": "Bordeaux Blend",
+      "type": "Red",
+      "region": "Coastal Region",
+      "volumeMl": 750,
+      "abv": 14.0,
+      "vivino": 4.2,
+      "vivinoCount": 4620,
+      "platters": 4.5,
+      "notes": "Five-varietal Bordeaux blend brimming with blackberry, fennel seed and dark cedar.",
+      "pairing": "Springbok loin, beef osso buco, hard mature cheeses",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 229.99,
+          "singlePromoPrice": 189.99,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R40",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=Creative%20Block%205"
+        },
+        {
+          "store": "Woolworths",
+          "line": "Woolworths WCellar",
+          "regPrice": 239.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 179.99,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=Creative%20Block%205&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-36",
+      "name": "Nederburg Double Barrel Reserve",
+      "producer": "Nederburg",
+      "cultivar": "Bordeaux Blend",
+      "type": "Red",
+      "region": "Paarl",
+      "volumeMl": 750,
+      "abv": 14.0,
+      "vivino": 4.0,
+      "vivinoCount": 1950,
+      "platters": 4.0,
+      "notes": "Double-matured Bordeaux blend with dark berry compote, vanilla pod and supple oak.",
+      "pairing": "Peppered rump steak, potjiekos, smoked brisket",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 159.99,
+          "singlePromoPrice": 129.99,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R30",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=Nederburg%20Double%20Barrel"
+        }
+      ]
+    },
+    {
+      "id": "sa-37",
+      "name": "Alto 1693 Red Blend",
+      "producer": "Alto Estate",
+      "cultivar": "Cabernet / Shiraz",
+      "type": "Red",
+      "region": "Stellenbosch",
+      "volumeMl": 750,
+      "abv": 14.0,
+      "vivino": 4.1,
+      "vivinoCount": 2840,
+      "platters": 4.0,
+      "notes": "Helderberg slopes richness: ripe plum, roasted spice, dark chocolate and velvet finish.",
+      "pairing": "Braaied lamb ribs, beef bourguignon, biltong",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 139.99,
+          "singlePromoPrice": 119.99,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R20",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=Alto%201693"
+        },
+        {
+          "store": "Woolworths",
+          "line": "Woolworths WCellar",
+          "regPrice": 139.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 104.99,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=Alto%201693&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-38",
+      "name": "Raats Granite Blocks Cabernet Franc",
+      "producer": "Raats Family Wines",
+      "cultivar": "Cabernet Franc",
+      "type": "Red",
+      "region": "Stellenbosch",
+      "volumeMl": 750,
+      "abv": 13.5,
+      "vivino": 4.1,
+      "vivinoCount": 1480,
+      "platters": 4.0,
+      "notes": "Perfumed red cherry, crushed graphite, fynbos herb and decomposed-granite freshness.",
+      "pairing": "Roast duck, herb-crusted rack of lamb, charcuterie",
+      "stores": [
+        {
+          "store": "Woolworths",
+          "line": "Woolworths WCellar",
+          "regPrice": 194.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 146.24,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=Raats%20Granite%20Blocks&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-39",
+      "name": "Neil Ellis West Coast Sauvignon Blanc",
+      "producer": "Neil Ellis",
+      "cultivar": "Sauvignon Blanc",
+      "type": "White",
+      "region": "Groenekloof",
+      "volumeMl": 750,
+      "abv": 13.0,
+      "vivino": 4.0,
+      "vivinoCount": 2250,
+      "platters": 4.0,
+      "notes": "Atlantic-cooled nectarine, passionfruit, crushed sea-shell and tangy lime.",
+      "pairing": "West Coast snoek, salt-and-pepper calamari, sushi",
+      "stores": [
+        {
+          "store": "Woolworths",
+          "line": "Woolworths WCellar",
+          "regPrice": 124.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 93.74,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=Neil%20Ellis%20West%20Coast&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-40",
+      "name": "La Motte Millennium",
+      "producer": "La Motte",
+      "cultivar": "Bordeaux Blend",
+      "type": "Red",
+      "region": "Franschhoek",
+      "volumeMl": 750,
+      "abv": 13.5,
+      "vivino": 4.1,
+      "vivinoCount": 5640,
+      "platters": 4.0,
+      "notes": "Merlot-Cabernet Franc elegance: dusty raspberry, mulberry, toffee oak and velvet grip.",
+      "pairing": "Roast leg of lamb, ostrich fillet, mushroom ragu",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 139.99,
+          "singlePromoPrice": 119.99,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R20",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=La%20Motte%20Millennium"
+        },
+        {
+          "store": "Woolworths",
+          "line": "Woolworths WCellar",
+          "regPrice": 144.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 108.74,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=La%20Motte%20Millennium&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-41",
+      "name": "Babylonstoren Mourvedre Rose",
+      "producer": "Babylonstoren",
+      "cultivar": "Rose",
+      "type": "Ros\u00e9",
+      "region": "Simonsberg-Paarl",
+      "volumeMl": 750,
+      "abv": 13.0,
+      "vivino": 4.2,
+      "vivinoCount": 3380,
+      "platters": 4.0,
+      "notes": "Pale salmon Provence style with wild strawberry, watermelon rind and dry mineral snap.",
+      "pairing": "Salmon sashimi, charcuterie board, poolside salads",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 154.99,
+          "singlePromoPrice": 139.99,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R15",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=Babylonstoren%20Rose"
+        },
+        {
+          "store": "Woolworths",
+          "line": "Woolworths WCellar",
+          "regPrice": 159.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 119.99,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=Babylonstoren%20Rose&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-42",
+      "name": "Delaire Graff Cabernet Franc Rose",
+      "producer": "Delaire Graff",
+      "cultivar": "Rose",
+      "type": "Ros\u00e9",
+      "region": "Stellenbosch",
+      "volumeMl": 750,
+      "abv": 13.0,
+      "vivino": 4.1,
+      "vivinoCount": 2190,
+      "platters": 4.0,
+      "notes": "Crisp redcurrant, pomegranate, subtle cassis leaf and bone-dry finish.",
+      "pairing": "Seared tuna tataki, grilled halloumi, summer mezze",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 149.99,
+          "singlePromoPrice": 129.99,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R20",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=Delaire%20Graff%20Rose"
+        },
+        {
+          "store": "Woolworths",
+          "line": "Woolworths WCellar",
+          "regPrice": 154.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 116.24,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=Delaire%20Graff%20Rose&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-43",
+      "name": "Pierre Jourdan Tranquille Blush",
+      "producer": "Haute Cabriere",
+      "cultivar": "Pinot Noir / Chardonnay",
+      "type": "Ros\u00e9",
+      "region": "Franschhoek",
+      "volumeMl": 750,
+      "abv": 11.5,
+      "vivino": 4.0,
+      "vivinoCount": 4510,
+      "platters": 3.5,
+      "notes": "Feather-light alcohol with delicate wild berry, rosewater and crisp citrus.",
+      "pairing": "Sunday picnics, smoked chicken salad, antipasti",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 109.99,
+          "singlePromoPrice": 89.99,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R20",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=Pierre%20Jourdan%20Tranquille"
+        },
+        {
+          "store": "Woolworths",
+          "line": "Woolworths WCellar",
+          "regPrice": 114.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 86.24,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=Pierre%20Jourdan%20Tranquille&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-44",
+      "name": "Leeuwenkuil Family Reserve Dry Rose",
+      "producer": "Leeuwenkuil",
+      "cultivar": "Rose",
+      "type": "Ros\u00e9",
+      "region": "Swartland",
+      "volumeMl": 750,
+      "abv": 12.5,
+      "vivino": 3.8,
+      "vivinoCount": 980,
+      "platters": 3.5,
+      "notes": "Dry Grenache-Syrah blush showing cranberry, pink grapefruit and clean herbal snap.",
+      "pairing": "Grilled prawns, Greek salad, wood-fired Margherita pizza",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 79.99,
+          "singlePromoPrice": 69.99,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R10",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=Leeuwenkuil%20Rose"
+        }
+      ]
+    },
+    {
+      "id": "sa-45",
+      "name": "Woolworths House Sauvignon Blanc",
+      "producer": "Woolworths Wines",
+      "cultivar": "Sauvignon Blanc",
+      "type": "White",
+      "region": "Western Cape",
+      "volumeMl": 750,
+      "abv": 12.5,
+      "vivino": 3.7,
+      "vivinoCount": 620,
+      "platters": 3.0,
+      "notes": "Zesty everyday white with cut grass, green apple and clean lemon finish.",
+      "pairing": "Fish & chips, weekday chicken stir-fry, green salads",
+      "stores": [
+        {
+          "store": "Woolworths",
+          "line": "Woolworths House",
+          "regPrice": 69.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 52.49,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=House%20Sauvignon%20Blanc&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-46",
+      "name": "Woolworths House Cabernet Sauvignon Merlot",
+      "producer": "Woolworths Wines",
+      "cultivar": "Cabernet / Merlot",
+      "type": "Red",
+      "region": "Western Cape",
+      "volumeMl": 750,
+      "abv": 13.5,
+      "vivino": 3.7,
+      "vivinoCount": 540,
+      "platters": 3.0,
+      "notes": "Soft plum, juicy red berries and approachable light oak for midweek pouring.",
+      "pairing": "Spaghetti bolognese, homemade burgers, boerewors rolls",
+      "stores": [
+        {
+          "store": "Woolworths",
+          "line": "Woolworths House",
+          "regPrice": 69.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 52.49,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=House%20Cabernet%20Merlot&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-47",
+      "name": "Simonsig Chenin Blanc Pinotage",
+      "producer": "Simonsig / WCellar",
+      "cultivar": "Chenin Blanc",
+      "type": "White",
+      "region": "Stellenbosch",
+      "volumeMl": 750,
+      "abv": 13.0,
+      "vivino": 3.8,
+      "vivinoCount": 490,
+      "platters": 3.5,
+      "notes": "Bright tropical Chenin lifted by white-pressed Pinotage strawberry aromatics.",
+      "pairing": "Roast pork loin, prawn tacos, mild Thai curries",
+      "stores": [
+        {
+          "store": "Woolworths",
+          "line": "Woolworths WCellar",
+          "regPrice": 99.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 74.99,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=Simonsig%20Chenin%20Blanc%20Pinotage&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-48",
+      "name": "Darling Cellars Black Granite Shiraz",
+      "producer": "Darling Cellars",
+      "cultivar": "Shiraz / Syrah",
+      "type": "Red",
+      "region": "Darling",
+      "volumeMl": 750,
+      "abv": 14.0,
+      "vivino": 3.9,
+      "vivinoCount": 780,
+      "platters": 3.5,
+      "notes": "Dryland bushvine Shiraz with smoky blackberry, white pepper and savoury depth.",
+      "pairing": "Pepper-crusted ostrich steak, braaied lamb chops",
+      "stores": [
+        {
+          "store": "Woolworths",
+          "line": "Woolworths WCellar",
+          "regPrice": 154.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 116.24,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=Darling%20Cellars%20Black%20Granite&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-49",
+      "name": "Ghost Corner Sauvignon Blanc",
+      "producer": "Ghost Corner (Cederberg)",
+      "cultivar": "Sauvignon Blanc",
+      "type": "White",
+      "region": "Elim",
+      "volumeMl": 750,
+      "abv": 13.0,
+      "vivino": 4.3,
+      "vivinoCount": 2640,
+      "platters": 4.5,
+      "notes": "Wind-swept Cape Agulhas icon: kelp salinity, blackcurrant leaf, fig and razor-sharp focus.",
+      "pairing": "Fresh West Coast crayfish, oysters, sashimi",
+      "stores": [
+        {
+          "store": "Woolworths",
+          "line": "Woolworths WCellar",
+          "regPrice": 319.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 239.99,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=Ghost%20Corner%20Sauvignon%20Blanc&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-50",
+      "name": "Iona Elgin Highlands Sauvignon Blanc",
+      "producer": "Iona",
+      "cultivar": "Sauvignon Blanc",
+      "type": "White",
+      "region": "Elgin",
+      "volumeMl": 750,
+      "abv": 13.0,
+      "vivino": 4.2,
+      "vivinoCount": 3740,
+      "platters": 4.5,
+      "notes": "Pure white grapefruit, kiwi, elderflower and subtle splash of Semillon creaminess.",
+      "pairing": "Pan-fried trout, asparagus risotto, goat cheese bruschetta",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 184.99,
+          "singlePromoPrice": 159.99,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R25",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=Iona%20Sauvignon%20Blanc"
+        },
+        {
+          "store": "Woolworths",
+          "line": "Woolworths WCellar",
+          "regPrice": 189.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 142.49,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=Iona%20Sauvignon%20Blanc&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-51",
+      "name": "Robertson Winery Dry Red 3L Box",
+      "producer": "Robertson Winery",
+      "cultivar": "Cabernet / Shiraz",
+      "type": "Boxed",
+      "region": "Robertson",
+      "volumeMl": 3000,
+      "abv": 13.0,
+      "vivino": 3.6,
+      "vivinoCount": 1420,
+      "platters": 3.0,
+      "notes": "Smooth, fruit-forward crowd-pleaser packed with ripe plum and soft berry spice (equals 4 bottles).",
+      "pairing": "Big family braais, potjiekos, burgers",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 169.99,
+          "singlePromoPrice": 139.99,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R30",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=Robertson%203L"
+        }
+      ]
+    },
+    {
+      "id": "sa-52",
+      "name": "Robertson Winery Sauvignon Blanc 3L Box",
+      "producer": "Robertson Winery",
+      "cultivar": "Sauvignon Blanc",
+      "type": "Boxed",
+      "region": "Robertson",
+      "volumeMl": 3000,
+      "abv": 12.5,
+      "vivino": 3.7,
+      "vivinoCount": 1690,
+      "platters": 3.0,
+      "notes": "Crisp tropical melon, green apple and refreshing dry finish on tap in the fridge (4 bottles).",
+      "pairing": "Poolside lunches, fish braai, summer salads",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 169.99,
+          "singlePromoPrice": 139.99,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R30",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=Robertson%20Sauvignon%20Blanc%203L"
+        }
+      ]
+    },
+    {
+      "id": "sa-53",
+      "name": "Two Oceans Sauvignon Blanc 3L Box",
+      "producer": "Two Oceans",
+      "cultivar": "Sauvignon Blanc",
+      "type": "Boxed",
+      "region": "Western Cape",
+      "volumeMl": 3000,
+      "abv": 12.5,
+      "vivino": 3.7,
+      "vivinoCount": 2150,
+      "platters": 3.0,
+      "notes": "Bright passionfruit, green fig and zesty lime freshness in a 4-bottle stay-fresh cask.",
+      "pairing": "Grilled hake, chicken sosaties, picnic platters",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 189.99,
+          "singlePromoPrice": 159.99,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R30",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=Two%20Oceans%203L"
+        }
+      ]
+    },
+    {
+      "id": "sa-54",
+      "name": "KWV Classic Collection Sauvignon Blanc 2L Box",
+      "producer": "KWV",
+      "cultivar": "Sauvignon Blanc",
+      "type": "Boxed",
+      "region": "Western Cape",
+      "volumeMl": 2000,
+      "abv": 13.0,
+      "vivino": 3.8,
+      "vivinoCount": 890,
+      "platters": 3.5,
+      "notes": "Estate-grade KWV Classic Sauvignon packed in a sleek 2L (2.67-bottle) fridge box.",
+      "pairing": "Seafood pasta, grilled chicken salad, feta & olives",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 169.99,
+          "singlePromoPrice": 149.99,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R20",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=KWV%20Classic%202L"
+        }
+      ]
+    },
+    {
+      "id": "sa-55",
+      "name": "Drostdy-Hof Claret Select 5L Box",
+      "producer": "Drostdy-Hof",
+      "cultivar": "Red Blend",
+      "type": "Boxed",
+      "region": "Western Cape",
+      "volumeMl": 5000,
+      "abv": 13.0,
+      "vivino": 3.5,
+      "vivinoCount": 940,
+      "platters": 3.0,
+      "notes": "Medium-bodied ruby red berry blend in an ultra-economical 5L (6.67-bottle) party cask.",
+      "pairing": "Large crowd braais, beef stew, pizza nights",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 229.99,
+          "singlePromoPrice": 199.99,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R30",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=Drostdy%20Hof%205L"
+        }
+      ]
+    },
+    {
+      "id": "sa-56",
+      "name": "Du Toitskloof Sauvignon Blanc 3L Box",
+      "producer": "Du Toitskloof",
+      "cultivar": "Sauvignon Blanc",
+      "type": "Boxed",
+      "region": "Breedekloof",
+      "volumeMl": 3000,
+      "abv": 13.0,
+      "vivino": 3.8,
+      "vivinoCount": 760,
+      "platters": 3.5,
+      "notes": "Punchy tropical guava, cut grass and crisp acidity\u2014one of SA's highest-rated boxed whites.",
+      "pairing": "Snoek on the coals, prawn curry, summer salads",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 199.99,
+          "singlePromoPrice": 169.99,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R30",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=Du%20Toitskloof%203L"
+        }
+      ]
+    },
+    {
+      "id": "sa-57",
+      "name": "Woolworths Dry Red Blend 3L Box",
+      "producer": "Woolworths Wines",
+      "cultivar": "Cabernet / Shiraz",
+      "type": "Boxed",
+      "region": "Western Cape",
+      "volumeMl": 3000,
+      "abv": 13.5,
+      "vivino": 3.7,
+      "vivinoCount": 510,
+      "platters": 3.0,
+      "notes": "Clean, vegan-friendly dark berry & spice house red in a 3L fridge-door cask.",
+      "pairing": "Midweek pasta, lamb chops, cheddar platters",
+      "stores": [
+        {
+          "store": "Woolworths",
+          "line": "Woolworths House",
+          "regPrice": 199.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 149.99,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=3L%20Box%20Wine&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-58",
+      "name": "Woolworths Crisp Dry White 3L Box",
+      "producer": "Woolworths Wines",
+      "cultivar": "Chenin / Sauvignon",
+      "type": "Boxed",
+      "region": "Western Cape",
+      "volumeMl": 3000,
+      "abv": 12.5,
+      "vivino": 3.7,
+      "vivinoCount": 590,
+      "platters": 3.0,
+      "notes": "Zesty Chenin-Sauvignon blend bursting with white peach and lime peel (4-bottle equivalent).",
+      "pairing": "Roast chicken, grilled calamari, mezze",
+      "stores": [
+        {
+          "store": "Woolworths",
+          "line": "Woolworths House",
+          "regPrice": 194.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 146.24,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=Dry%20White%203L&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-59",
+      "name": "Lautus De-Alcoholised Savvy White",
+      "producer": "Lautus",
+      "cultivar": "Sauvignon Blanc",
+      "type": "De-alcoholised",
+      "region": "Stellenbosch",
+      "volumeMl": 750,
+      "abv": 0.3,
+      "vivino": 3.8,
+      "vivinoCount": 680,
+      "platters": 3.5,
+      "notes": "Crafted by winemaker Reg Holder: genuine lime blossom, passionfruit and dry wine-like acidity (<0.5% ABV).",
+      "pairing": "Fresh sushi, grilled linefish, weekday lunches",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 119.99,
+          "singlePromoPrice": 99.99,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R20",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=Lautus"
+        },
+        {
+          "store": "Woolworths",
+          "line": "Woolworths WCellar",
+          "regPrice": 124.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 93.74,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=Lautus&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-60",
+      "name": "Lautus De-Alcoholised Sparkling",
+      "producer": "Lautus",
+      "cultivar": "Sparkling White",
+      "type": "De-alcoholised",
+      "region": "Western Cape",
+      "volumeMl": 750,
+      "abv": 0.3,
+      "vivino": 3.9,
+      "vivinoCount": 590,
+      "platters": 3.5,
+      "notes": "Crisp green apple, pear blossom and delicate fine mousse without the alcohol.",
+      "pairing": "Baby showers, Sunday brunch, oysters",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 139.99,
+          "singlePromoPrice": 119.99,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R20",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=Lautus%20Sparkling"
+        },
+        {
+          "store": "Woolworths",
+          "line": "Woolworths WCellar",
+          "regPrice": 144.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 108.74,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=Lautus%20Sparkling&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-61",
+      "name": "Lautus De-Alcoholised Savvy Red",
+      "producer": "Lautus",
+      "cultivar": "Shiraz / Pinotage",
+      "type": "De-alcoholised",
+      "region": "Paarl",
+      "volumeMl": 750,
+      "abv": 0.3,
+      "vivino": 3.6,
+      "vivinoCount": 410,
+      "platters": 3.0,
+      "notes": "Red plum, rooibos tea leaf, gentle oak tannin and savoury dry finish (<0.5% ABV).",
+      "pairing": "Roast lamb, mushroom burgers, charcuterie",
+      "stores": [
+        {
+          "store": "Woolworths",
+          "line": "Woolworths WCellar",
+          "regPrice": 124.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 93.74,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=Lautus%20Red&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-62",
+      "name": "Leopard's Leap Natura De-Alcoholised Classic White",
+      "producer": "Leopard's Leap",
+      "cultivar": "Chenin / Muscat",
+      "type": "De-alcoholised",
+      "region": "Franschhoek",
+      "volumeMl": 750,
+      "abv": 0.4,
+      "vivino": 3.7,
+      "vivinoCount": 720,
+      "platters": 3.0,
+      "notes": "Lively tropical fruit, white blossom and crisp low-calorie finish.",
+      "pairing": "Chicken salad, light pasta, summer picnics",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 84.99,
+          "singlePromoPrice": 69.99,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R15",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=Leopards%20Leap%20Natura"
+        },
+        {
+          "store": "Woolworths",
+          "line": "Woolworths WCellar",
+          "regPrice": 89.99,
+          "singlePromoPrice": null,
+          "multiBuyPrice": 67.49,
+          "promoText": "Buy Any 2 Save 25%",
+          "promoRequiresMulti": true,
+          "url": "https://www.woolworths.co.za/cat?Ntt=Natura&Dy=1"
+        }
+      ]
+    },
+    {
+      "id": "sa-63",
+      "name": "Leopard's Leap Natura De-Alcoholised Classic Red",
+      "producer": "Leopard's Leap",
+      "cultivar": "Cinsault / Shiraz",
+      "type": "De-alcoholised",
+      "region": "Franschhoek",
+      "volumeMl": 750,
+      "abv": 0.4,
+      "vivino": 3.6,
+      "vivinoCount": 530,
+      "platters": 3.0,
+      "notes": "Sweet red berries, subtle spice and light refreshing structure served slightly chilled.",
+      "pairing": "Wood-fired pizza, sosaties, tomato pasta",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 84.99,
+          "singlePromoPrice": 69.99,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R15",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=Leopards%20Leap%20Natura%20Red"
+        }
+      ]
+    },
+    {
+      "id": "sa-64",
+      "name": "Van Loveren Almost Zero Radiant Red",
+      "producer": "Van Loveren",
+      "cultivar": "Red Blend",
+      "type": "De-alcoholised",
+      "region": "Robertson",
+      "volumeMl": 750,
+      "abv": 0.4,
+      "vivino": 3.5,
+      "vivinoCount": 460,
+      "platters": 3.0,
+      "notes": "Juicy mulberry and ripe cherry flavours with minimal calories and <0.5% ABV.",
+      "pairing": "Midweek braai, burgers, roast chicken",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 79.99,
+          "singlePromoPrice": 64.99,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R15",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=Van%20Loveren%20Almost%20Zero"
+        }
+      ]
+    },
+    {
+      "id": "sa-65",
+      "name": "Norah's Vale De-Alcoholised Sparkling Rose",
+      "producer": "Norah's Vale",
+      "cultivar": "Sparkling Rose",
+      "type": "De-alcoholised",
+      "region": "Robertson",
+      "volumeMl": 750,
+      "abv": 0.2,
+      "vivino": 3.8,
+      "vivinoCount": 340,
+      "platters": 3.0,
+      "notes": "Delicate wild strawberry, rose petal and lively dry bubbles for alcohol-free toasts.",
+      "pairing": "Berry pavlova, smoked salmon canapes, high tea",
+      "stores": [
+        {
+          "store": "Checkers",
+          "line": "Checkers LiquorShop",
+          "regPrice": 99.99,
+          "singlePromoPrice": 84.99,
+          "multiBuyPrice": null,
+          "promoText": "Xtra Savings Save R15",
+          "promoRequiresMulti": false,
+          "url": "https://www.checkers.co.za/search?q=De-Alcoholised%20Sparkling%20Rose"
+        }
+      ]
+    }
+  ]
+}
