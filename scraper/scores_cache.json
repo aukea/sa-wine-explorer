@@ -258,5 +258,69 @@
   "norah's vale de-alcoholised sparkling rose": {
     "vivino": 3.8,
     "vivinoCount": 340
+  },
+  "the wolftrap red syrah mourvedre viognier": {
+    "vivino": 3.8,
+    "vivinoCount": 6120
+  },
+  "woolworths signature chenin blanc ken forrester": {
+    "vivino": 4.2,
+    "vivinoCount": 890
+  },
+  "woolworths signature chardonnay paul cluver": {
+    "vivino": 4.2,
+    "vivinoCount": 740
+  },
+  "woolworths signature cabernet sauvignon hartenberg": {
+    "vivino": 4.2,
+    "vivinoCount": 680
+  },
+  "woolworths cap classique brut villiera": {
+    "vivino": 4.0,
+    "vivinoCount": 950
+  },
+  "robertson winery dry red": {
+    "vivino": 3.6,
+    "vivinoCount": 1420
+  },
+  "robertson winery sauvignon blanc": {
+    "vivino": 3.7,
+    "vivinoCount": 1690
+  },
+  "two oceans sauvignon blanc": {
+    "vivino": 3.7,
+    "vivinoCount": 2150
+  },
+  "kwv classic collection sauvignon blanc": {
+    "vivino": 3.8,
+    "vivinoCount": 890
+  },
+  "drostdy-hof claret select": {
+    "vivino": 3.5,
+    "vivinoCount": 940
+  },
+  "du toitskloof sauvignon blanc": {
+    "vivino": 3.8,
+    "vivinoCount": 760
+  },
+  "woolworths dry red blend": {
+    "vivino": 3.7,
+    "vivinoCount": 510
+  },
+  "woolworths crisp dry white": {
+    "vivino": 3.7,
+    "vivinoCount": 590
+  },
+  "leopards leap natura de-alcoholised classic white": {
+    "vivino": 3.7,
+    "vivinoCount": 720
+  },
+  "leopards leap natura de-alcoholised classic red": {
+    "vivino": 3.6,
+    "vivinoCount": 530
+  },
+  "norahs vale de-alcoholised sparkling rose": {
+    "vivino": 3.8,
+    "vivinoCount": 340
   }
 }
