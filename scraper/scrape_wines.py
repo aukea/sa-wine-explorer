@@ -27,7 +27,7 @@ WOOLWORTHS_SEARCH = f"{WOOLWORTHS_BASE}/cat?Ntt=wine&Dy=1&No={{offset}}"
 
 HEADERS = {
     "User-Agent": (
-        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
         "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"
     ),
     "Accept-Language": "en-ZA,en;q=0.9",
@@ -181,7 +181,7 @@ async def scrape_checkers(context, max_pages: int = 6) -> list[dict]:
         print(f"[Checkers] Scraping page {p_idx + 1}/{max_pages}...")
         try:
             await page.goto(url, wait_until="domcontentloaded", timeout=45000)
-            await page.wait_for_timeout(2500)
+            await page.wait_for_timeout(3000)
         except Exception as exc:
             print(f"  [Checkers skip] {exc}")
             break
@@ -244,7 +244,7 @@ async def scrape_woolworths(context, max_pages: int = 6) -> list[dict]:
         print(f"[Woolworths] Scraping page {p_idx + 1}/{max_pages}...")
         try:
             await page.goto(url, wait_until="domcontentloaded", timeout=45000)
-            await page.wait_for_timeout(2800)
+            await page.wait_for_timeout(3200)
         except Exception as exc:
             print(f"  [Woolworths skip] {exc}")
             break
@@ -262,32 +262,20 @@ async def scrape_woolworths(context, max_pages: int = 6) -> list[dict]:
             if not title_el or not price_el:
                 continue
 
-            proxy_url = os.getenv("PROXY_URL")
-    is_ci = os.getenv("GITHUB_ACTIONS") == "true"
+            raw_title = (await title_el.inner_text()).strip()
+            if any(skip in raw_title.lower() for skip in ["glass", "decanter", "opener", "cooler", "bag", "gift bag", "gin"]):
+                continue
 
-    # On your Mac (not CI), open a real browser window so Cloudflare/Akamai pass immediately
-    launch_kwargs = {
-        "headless": is_ci,
-        "args": ["--disable-blink-features=AutomationControlled"],
-    }
-    if proxy_url:
-        launch_kwargs["proxy"] = {"server": proxy_url}
+            price_raw = (await price_el.inner_text()).strip()
+            all_nums = [float(x.replace(",", ".")) for x in re.findall(r"\d+(?:[.,]\d{1,2})?", price_raw.replace(" ", ""))]
+            if not all_nums:
+                continue
 
-    async with async_playwright() as p:
-        browser = await p.chromium.launch(**launch_kwargs)
-        context = await browser.new_context(
-            user_agent=HEADERS["User-Agent"],
-            locale="en-ZA",
-            timezone_id="Africa/Johannesburg",
-            viewport={"width": 1366, "height": 850},
-        )
-        await context.add_init_script(
-            "Object.defineProperty(navigator, 'webdriver', {get: () => undefined})"
-        )
-        chk_raw = await scrape_checkers(context, max_pages=6)
-        ww_raw = await scrape_woolworths(context, max_pages=6)
-        print(f"Scraped raw cards -> Checkers: {len(chk_raw)}, Woolworths: {len(ww_raw)}")
-        await browser.close()
+            reg_price = round(max(all_nums), 2)
+            now_price = round(min(all_nums), 2)
+            promo_text = (await promo_el.inner_text()).strip() if promo_el else None
+            href = await link_el.get_attribute("href") if link_el else ""
+
             single_promo, multi_buy, req_multi = parse_promo_structure(reg_price, now_price, promo_text or "")
             line = "Woolworths Signature" if "woolworths" in raw_title.lower() else "Woolworths WCellar"
             full_url = f"{WOOLWORTHS_BASE}{href}" if href.startswith("/") else (href or WOOLWORTHS_BASE)
@@ -315,7 +303,13 @@ async def main():
     platters_map = load_json(PLATTERS_PATH, {})
 
     proxy_url = os.getenv("PROXY_URL")
-    launch_kwargs = {"headless": True}
+    is_ci = os.getenv("GITHUB_ACTIONS") == "true"
+
+    # Open a real visible browser locally on Mac so Cloudflare/Akamai let SA residential traffic straight through
+    launch_kwargs = {
+        "headless": is_ci,
+        "args": ["--disable-blink-features=AutomationControlled"],
+    }
     if proxy_url:
         launch_kwargs["proxy"] = {"server": proxy_url}
 
@@ -325,9 +319,14 @@ async def main():
             user_agent=HEADERS["User-Agent"],
             locale="en-ZA",
             timezone_id="Africa/Johannesburg",
+            viewport={"width": 1366, "height": 850},
+        )
+        await context.add_init_script(
+            "Object.defineProperty(navigator, 'webdriver', {get: () => undefined})"
         )
         chk_raw = await scrape_checkers(context, max_pages=6)
         ww_raw = await scrape_woolworths(context, max_pages=6)
+        print(f"Scraped raw cards -> Checkers: {len(chk_raw)}, Woolworths: {len(ww_raw)}")
         await browser.close()
 
     merged: dict[str, dict] = {}

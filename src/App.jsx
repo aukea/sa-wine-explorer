@@ -2173,7 +2173,7 @@ function getBfbBadgeClasses(bfb) {
 
 export default function App() {
   const [rawWines, setRawWines] = useState(INITIAL_WINES);
-  const [lastUpdated, setLastUpdated] = useState("Nov 2026 Snapshot");
+  const [lastUpdated, setLastUpdated] = useState("29 Nov 2026");
 
   const [searchQuery, setSearchQuery] = useState("");
   const [selectedType, setSelectedType] = useState("All");
@@ -2193,7 +2193,7 @@ export default function App() {
   const [hoveredWineId, setHoveredWineId] = useState(null);
 
   useEffect(() => {
-    fetch("./wines.json")
+    fetch(`./wines.json?t=${Date.now()}`, { cache: "no-store" })
       .then((res) => (res.ok ? res.json() : null))
       .then((data) => {
         if (data && Array.isArray(data.wines) && data.wines.length > 0) {
@@ -2638,7 +2638,7 @@ export default function App() {
               </select>
               <span className="text-stone-400">|</span>
               <span>
-                <strong>{aboveBelowStats.above}</strong> above avg •{" "}
+                <strong>{aboveBelowStats.above}</strong> above avg • 
                 <strong>{aboveBelowStats.below}</strong> below
               </span>
             </div>
