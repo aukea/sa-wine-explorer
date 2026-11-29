@@ -262,20 +262,32 @@ async def scrape_woolworths(context, max_pages: int = 6) -> list[dict]:
             if not title_el or not price_el:
                 continue
 
-            raw_title = (await title_el.inner_text()).strip()
-            if any(skip in raw_title.lower() for skip in ["glass", "decanter", "opener", "cooler", "bag", "gift bag", "gin"]):
-                continue
+            proxy_url = os.getenv("PROXY_URL")
+    is_ci = os.getenv("GITHUB_ACTIONS") == "true"
 
-            price_raw = (await price_el.inner_text()).strip()
-            all_nums = [float(x.replace(",", ".")) for x in re.findall(r"\d+(?:[.,]\d{1,2})?", price_raw.replace(" ", ""))]
-            if not all_nums:
-                continue
+    # On your Mac (not CI), open a real browser window so Cloudflare/Akamai pass immediately
+    launch_kwargs = {
+        "headless": is_ci,
+        "args": ["--disable-blink-features=AutomationControlled"],
+    }
+    if proxy_url:
+        launch_kwargs["proxy"] = {"server": proxy_url}
 
-            reg_price = round(max(all_nums), 2)
-            now_price = round(min(all_nums), 2)
-            promo_text = (await promo_el.inner_text()).strip() if promo_el else None
-            href = await link_el.get_attribute("href") if link_el else ""
-
+    async with async_playwright() as p:
+        browser = await p.chromium.launch(**launch_kwargs)
+        context = await browser.new_context(
+            user_agent=HEADERS["User-Agent"],
+            locale="en-ZA",
+            timezone_id="Africa/Johannesburg",
+            viewport={"width": 1366, "height": 850},
+        )
+        await context.add_init_script(
+            "Object.defineProperty(navigator, 'webdriver', {get: () => undefined})"
+        )
+        chk_raw = await scrape_checkers(context, max_pages=6)
+        ww_raw = await scrape_woolworths(context, max_pages=6)
+        print(f"Scraped raw cards -> Checkers: {len(chk_raw)}, Woolworths: {len(ww_raw)}")
+        await browser.close()
             single_promo, multi_buy, req_multi = parse_promo_structure(reg_price, now_price, promo_text or "")
             line = "Woolworths Signature" if "woolworths" in raw_title.lower() else "Woolworths WCellar"
             full_url = f"{WOOLWORTHS_BASE}{href}" if href.startswith("/") else (href or WOOLWORTHS_BASE)
