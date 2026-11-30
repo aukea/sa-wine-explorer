@@ -322,5 +322,661 @@
   "norahs vale de-alcoholised sparkling rose": {
     "vivino": 3.8,
     "vivinoCount": 340
+  },
+  "durbanville hills shiraz": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "groot constantia lady of abundance": {
+    "vivino": 3.9,
+    "vivinoCount": 45
+  },
+  "hartenberg cabernet sauvignon": {
+    "vivino": 4.2,
+    "vivinoCount": 45
+  },
+  "house of mandela shiraz": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "klein dasbosch petit verdot": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "saronsberg seismic red blend": {
+    "vivino": 3.9,
+    "vivinoCount": 45
+  },
+  "allesverloren cabernet sauvignon": {
+    "vivino": 3.9,
+    "vivinoCount": 45
+  },
+  "four cousins smooth dry red": {
+    "vivino": 3.6,
+    "vivinoCount": 45
+  },
+  "spier creative block 5 red blend": {
+    "vivino": 4.0,
+    "vivinoCount": 45
+  },
+  "lavenir provenance pinotage": {
+    "vivino": 3.9,
+    "vivinoCount": 45
+  },
+  "protea cabernet sauvignon": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "jordan chameleon syrah": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "namaqua pinotage": {
+    "vivino": 3.6,
+    "vivinoCount": 45
+  },
+  "paul cl\u00fcver village pinot noir": {
+    "vivino": 3.8,
+    "vivinoCount": 45
+  },
+  "rustenberg stellenbosch malbec": {
+    "vivino": 3.8,
+    "vivinoCount": 45
+  },
+  "porcupine ridge merlot": {
+    "vivino": 3.6,
+    "vivinoCount": 45
+  },
+  "cederberg merlot shiraz red blend": {
+    "vivino": 3.8,
+    "vivinoCount": 45
+  },
+  "raka spliced red blend": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "spier signature collection cabernet sauvignon": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "nitida roxia": {
+    "vivino": 3.6,
+    "vivinoCount": 45
+  },
+  "diemersfontein pinotage": {
+    "vivino": 3.8,
+    "vivinoCount": 45
+  },
+  "barista pinotage": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "kaapzicht pinotage": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "ridgeback wines the journey": {
+    "vivino": 3.9,
+    "vivinoCount": 45
+  },
+  "spier creative block 3 red blend": {
+    "vivino": 4.0,
+    "vivinoCount": 45
+  },
+  "kanonkop estate paul sauer": {
+    "vivino": 4.3,
+    "vivinoCount": 45
+  },
+  "beyerskloof cabernet sauvignon merlot": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "darling cellars classic cabernet sauvignon merlot": {
+    "vivino": 3.6,
+    "vivinoCount": 45
+  },
+  "franschhoek cellar sauvignon blanc": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "haute cabri\u00e8re unwooded chardonnay": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "spier good natured organic sauvignon blanc": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "jakkalsvlei chenin blanc": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "gra\u00e7a casa de ouro dry": {
+    "vivino": 3.6,
+    "vivinoCount": 45
+  },
+  "robertson winery chapel": {
+    "vivino": 3.6,
+    "vivinoCount": 45
+  },
+  "alvis drift signature selection chardonnay": {
+    "vivino": 3.6,
+    "vivinoCount": 45
+  },
+  "boschendal 1685 collection chardonnay": {
+    "vivino": 3.8,
+    "vivinoCount": 45
+  },
+  "protea pinot grigio": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "kwv chenin blanc": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "backsberg sauvignon blanc": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "groote post chenin blanc": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "vrede en lust anni sauvignon blanc": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "merwida sauvignon blanc": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "laborie sauvignon blanc": {
+    "vivino": 3.6,
+    "vivinoCount": 45
+  },
+  "aa badenhorst family wines secateurs chenin blanc": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "durbanville hills collectors reserve the cape mist sauvignon blanc": {
+    "vivino": 3.8,
+    "vivinoCount": 45
+  },
+  "perdeberg cellar the vineyard collection chenin blanc": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "diemersdal sauvignon blanc reserve": {
+    "vivino": 3.8,
+    "vivinoCount": 45
+  },
+  "vineyard friends chenin blanc": {
+    "vivino": 3.6,
+    "vivinoCount": 45
+  },
+  "diemersfontein sauvignon blanc": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "nitida roxia sauvignon blanc": {
+    "vivino": 3.6,
+    "vivinoCount": 45
+  },
+  "protea chardonnay": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "kleine zalze cellar selection sauvignon blanc": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "landskroon chenin blanc": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "cederberg bukettraube": {
+    "vivino": 3.8,
+    "vivinoCount": 45
+  },
+  "boschendal 1685 collection chenin blanc": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "niel joubert chenin blanc": {
+    "vivino": 3.6,
+    "vivinoCount": 45
+  },
+  "warwick the first lady dry ros\u00e9": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "the saints saint claire natural sweet": {
+    "vivino": 3.6,
+    "vivinoCount": 45
+  },
+  "durbanville hills merlot": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "la motte vin de joie ros\u00e9": {
+    "vivino": 3.8,
+    "vivinoCount": 45
+  },
+  "cederberg": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "cape fynbos cinsault ros\u00e9": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "maudes selection": {
+    "vivino": 3.6,
+    "vivinoCount": 45
+  },
+  "protea dry": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "gra\u00e7a": {
+    "vivino": 3.6,
+    "vivinoCount": 45
+  },
+  "marras ros\u00e9": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "four cousins skinny light sweet ros\u00e9": {
+    "vivino": 3.6,
+    "vivinoCount": 45
+  },
+  "boschendal blanc de noir": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "nederburg classic ros\u00e9": {
+    "vivino": 3.6,
+    "vivinoCount": 45
+  },
+  "ch\u00e2teau desclans whispering angel": {
+    "vivino": 4.3,
+    "vivinoCount": 45
+  },
+  "drostdy hof premium natural sweet": {
+    "vivino": 3.6,
+    "vivinoCount": 45
+  },
+  "nalu ros\u00e9 moscato perl\u00e9": {
+    "vivino": 3.6,
+    "vivinoCount": 45
+  },
+  "boschendal the rose garden": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "icandy lollipop ros\u00e9": {
+    "vivino": 3.6,
+    "vivinoCount": 45
+  },
+  "vriesenhof grenache": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "autumn harvest crackling crisp perl\u00e9": {
+    "vivino": 3.5,
+    "vivinoCount": 45
+  },
+  "oakridge cinsault": {
+    "vivino": 3.6,
+    "vivinoCount": 45
+  },
+  "nalu": {
+    "vivino": 3.6,
+    "vivinoCount": 45
+  },
+  "waterford estate rose-mary blanc de noir": {
+    "vivino": 3.8,
+    "vivinoCount": 45
+  },
+  "de grendel ros\u00e9": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "diemersdal sauvignon ros\u00e9": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "boschendal cap classique brut ros\u00e9 nv": {
+    "vivino": 3.9,
+    "vivinoCount": 45
+  },
+  "weltervrede philip jonker entheos brut cap classique": {
+    "vivino": 3.9,
+    "vivinoCount": 45
+  },
+  "annabelle cuv\u00e9e blanche": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "krone cap classique borealis cuv\u00e9e brut": {
+    "vivino": 3.9,
+    "vivinoCount": 45
+  },
+  "miss molly petit ros\u00e9 brut": {
+    "vivino": 3.9,
+    "vivinoCount": 45
+  },
+  "annabelle cuv\u00e9e ros\u00e9": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "villiera 22 carat gold nectar": {
+    "vivino": 4.1,
+    "vivinoCount": 45
+  },
+  "laborie m\u00e9thode cap classique brut": {
+    "vivino": 3.9,
+    "vivinoCount": 45
+  },
+  "wildekrans methode cap classique demi sec": {
+    "vivino": 3.9,
+    "vivinoCount": 45
+  },
+  "robertson winery mimosa berry infused sparkling spritzer": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "spier cap classique chardonnay pinot noir brut": {
+    "vivino": 3.9,
+    "vivinoCount": 45
+  },
+  "laborie cap classique cap classique le grand nectar": {
+    "vivino": 3.9,
+    "vivinoCount": 45
+  },
+  "steenberg sauvignon blanc": {
+    "vivino": 3.8,
+    "vivinoCount": 45
+  },
+  "charles fox reserve brut cap classique": {
+    "vivino": 4.0,
+    "vivinoCount": 45
+  },
+  "mo\u00ebt & chandon ros\u00e9 imp\u00e9rial champagne": {
+    "vivino": 4.3,
+    "vivinoCount": 45
+  },
+  "graham beck brut ros\u00e9 nv cap classique": {
+    "vivino": 4.0,
+    "vivinoCount": 45
+  },
+  "jc le roux s\u00e9lection vivante la fleurette": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "kleine zalze cap classique nv brut": {
+    "vivino": 3.9,
+    "vivinoCount": 45
+  },
+  "durbanville hills sauvignon blanc sparkling": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "haute cabri\u00e8re tranquille sparkle": {
+    "vivino": 3.8,
+    "vivinoCount": 45
+  },
+  "pongr\u00e1cz noble nectar cap classique": {
+    "vivino": 3.9,
+    "vivinoCount": 45
+  },
+  "robertson winery sparkling sweet ros\u00e9": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "mo\u00ebt & chandon imp\u00e9rial demi-sec nectar imp\u00e9rial ros\u00e9 champagne": {
+    "vivino": 4.3,
+    "vivinoCount": 45
+  },
+  "rain dance smooth dry": {
+    "vivino": 3.5,
+    "vivinoCount": 45
+  },
+  "flowerfull light sauvignon blanc": {
+    "vivino": 3.5,
+    "vivinoCount": 45
+  },
+  "drostdy hof smooth claret": {
+    "vivino": 3.5,
+    "vivinoCount": 45
+  },
+  "robertson winery merlot": {
+    "vivino": 3.6,
+    "vivinoCount": 45
+  },
+  "robertson winery natural sweet": {
+    "vivino": 3.5,
+    "vivinoCount": 45
+  },
+  "bruce jack wines merlot": {
+    "vivino": 3.6,
+    "vivinoCount": 45
+  },
+  "du toitskloof chenin blanc": {
+    "vivino": 3.5,
+    "vivinoCount": 45
+  },
+  "du toitskloof cabernet sauvignonshiraz": {
+    "vivino": 3.5,
+    "vivinoCount": 45
+  },
+  "elephants cousin natural sweet": {
+    "vivino": 3.5,
+    "vivinoCount": 45
+  },
+  "du toitskloof heritage sauvignon blanc": {
+    "vivino": 3.5,
+    "vivinoCount": 45
+  },
+  "drostdy hof adelpracht": {
+    "vivino": 3.5,
+    "vivinoCount": 45
+  },
+  "drostdy hof dry": {
+    "vivino": 3.5,
+    "vivinoCount": 45
+  },
+  "4th street sweet": {
+    "vivino": 3.5,
+    "vivinoCount": 45
+  },
+  "drostdy hof premium adelpracht white blend": {
+    "vivino": 3.5,
+    "vivinoCount": 45
+  },
+  "namaqua extra light": {
+    "vivino": 3.5,
+    "vivinoCount": 45
+  },
+  "just dry": {
+    "vivino": 3.5,
+    "vivinoCount": 45
+  },
+  "robertson winery chenin blanc": {
+    "vivino": 3.5,
+    "vivinoCount": 45
+  },
+  "du toitskloof pinotagemerlotruby cabernet": {
+    "vivino": 3.5,
+    "vivinoCount": 45
+  },
+  "robertson winery smooth dry": {
+    "vivino": 3.5,
+    "vivinoCount": 45
+  },
+  "swartland winery collection chenin blanc": {
+    "vivino": 3.6,
+    "vivinoCount": 45
+  },
+  "elephants cousin dry": {
+    "vivino": 3.5,
+    "vivinoCount": 45
+  },
+  "meerkat burrow blend": {
+    "vivino": 3.5,
+    "vivinoCount": 45
+  },
+  "namaqua elegant": {
+    "vivino": 3.5,
+    "vivinoCount": 45
+  },
+  "oakridge blend": {
+    "vivino": 3.5,
+    "vivinoCount": 45
+  },
+  "robertson winery ruby cabernet": {
+    "vivino": 3.6,
+    "vivinoCount": 45
+  },
+  "rain dance sweet": {
+    "vivino": 3.5,
+    "vivinoCount": 45
+  },
+  "odd bins 547 merlot": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "odd bins 989 pinot noir": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "odd bins 944 merlotmalbec": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "odd bins 447 chardonnaychenin blanc": {
+    "vivino": 3.6,
+    "vivinoCount": 45
+  },
+  "odd bins 736 pinotage": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "odd bins 541 merlot": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "odd bins 255 sauvignon blanc": {
+    "vivino": 3.6,
+    "vivinoCount": 45
+  },
+  "odd bins 442 viogniermarsannemuscat blanc": {
+    "vivino": 3.6,
+    "vivinoCount": 45
+  },
+  "odd bins 148 chenin blanc": {
+    "vivino": 3.6,
+    "vivinoCount": 45
+  },
+  "odd bins 744 pinotage": {
+    "vivino": 3.6,
+    "vivinoCount": 45
+  },
+  "odd bins 545 merlot": {
+    "vivino": 3.6,
+    "vivinoCount": 45
+  },
+  "odd bins 929 pinot noirgrenache": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "odd bins 264 sauvignon blanc": {
+    "vivino": 3.6,
+    "vivinoCount": 45
+  },
+  "odd bins 546 merlot": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "odd bins 644 shiraz": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "odd bins 444 marsanne": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "odd bins 336 chardonnay": {
+    "vivino": 3.6,
+    "vivinoCount": 45
+  },
+  "odd bins 543 merlot": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "odd bins 141 old vines chenin blanc": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "odd bins 25 m\u00e9thode cap classique nectar": {
+    "vivino": 3.8,
+    "vivinoCount": 45
+  },
+  "odd bins 990 red blend": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "odd bins 742 pinotage": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "odd bins 741 pinotage": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "odd bins 142 chenin blanc": {
+    "vivino": 3.6,
+    "vivinoCount": 45
+  },
+  "odd bins 253 sauvignon blanc": {
+    "vivino": 3.6,
+    "vivinoCount": 45
+  },
+  "jc le roux vivante la fleurette non-alcoholic sparkling": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "kwv annabelle cuvee ros\u00e9 non-alcoholic": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "robertson winery dry white non-alcoholic": {
+    "vivino": 3.6,
+    "vivinoCount": 45
+  },
+  "robertson winery non-alcoholic sweet sparkling": {
+    "vivino": 3.6,
+    "vivinoCount": 45
+  },
+  "van loveren almost zero de-alcoholised moscato": {
+    "vivino": 3.6,
+    "vivinoCount": 45
+  },
+  "van loveren almost zero de-alcoholised sauvignon blanc": {
+    "vivino": 3.6,
+    "vivinoCount": 45
+  },
+  "jc le roux non-alcoholic le domaine": {
+    "vivino": 3.7,
+    "vivinoCount": 45
+  },
+  "van loveren almost zero de-alcoholised merlot": {
+    "vivino": 3.6,
+    "vivinoCount": 45
+  },
+  "van hunks non-alcoholic": {
+    "vivino": 3.7,
+    "vivinoCount": 45
   }
 }
